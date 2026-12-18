@@ -1,48 +1,43 @@
-# Awesome-Distributed-Cloud-Infrastructure
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Distributed Cloud Infrastructure Banner" width="100%" />
+</p>
 
-## Top Distributed Cloud Infrastructure Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Distributed-Cloud-Infrastructure/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Distributed-Cloud-Infrastructure?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Distributed-Cloud-Infrastructure/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌐 Awesome Distributed Cloud Infrastructure
 
+> **Curated List of Distributed Cloud Infrastructure SaaS Platforms & Open-Source GitHub Projects**  
+> *Edge Compute Networks • Multi-Region Orchestration • Hybrid Cloud Control Planes • Distributed Storage & Databases • Anycast/Mesh Networking*  
+> **Last updated: December 2026**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository is a comprehensive, SEO-curated directory of **SaaS/commercial platforms** and **open-source projects** for **Distributed Cloud Infrastructure**, **edge computing**, and **multi-cloud orchestration**. These platforms extend cloud compute, distributed storage, geo-distributed SQL databases, and Anycast/mesh networking across global edge PoPs, local metro zones, on-premises datacenters, and sovereign cloud regions—delivering single-digit millisecond latency, strict data residency compliance, automated geo-routing, and unified multi-cluster Kubernetes management.
 
-*Focused on Edge Compute Networks, Multi-Region Orchestration, Hybrid Cloud Control Planes, Distributed Storage & Anycast/Mesh Networking*  
+Contributions are welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Distributed Cloud Infrastructure**. These platforms extend cloud compute, storage, databases, and networking across geographically dispersed edge PoPs, local metro zones, on-premises datacenters, and multi-cloud regions—delivering single-digit millisecond latency, strict data residency compliance, automated geo-routing, and unified multi-cluster orchestration.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **distributed cloud infrastructure** market is valued at approximately **$5.9B–$9.1B in 2026** (up from ~$4.8B–$5.3B in 2025) and is projected to reach **$14.8B–$19.2B by 2030** (~17%–23% CAGR), fueled by edge AI inference, 5G/MEC rollouts, and strict data sovereignty mandates. The sector is **moderately concentrated at the hyperscale/CDN core**—where AWS, Microsoft Azure, Google Cloud, Oracle, and Cloudflare capture the majority of enterprise spend—while remaining **vibrantly fragmented in developer-first edge runtimes, sovereign/hybrid Kubernetes orchestration, and specialized bare-metal/mesh layers**.
 
-**Examples** include Oracle Distributed Cloud, Cloudflare, Fastly, AWS Local Zones, Azure Arc, Google Distributed Cloud, Akamai Connected Cloud, Fly.io, Equinix Metal, and StackPath (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, multi-cluster Kubernetes federation, lightweight edge Kubernetes distributions, distributed storage and databases, Anycast/mesh networking, and isolate edge runtimes — ideal for cloud architects, infrastructure engineers, SREs, and distributed systems developers.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,140 +52,105 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Fly.io](https://fly.io)** | Developer-focused distributed application platform running Firecracker microVMs across 30+ global regions with private WireGuard mesh networking, Anycast routing, and distributed Postgres/LiteFS. | Pay-as-you-go Developer plan with **$0 base fee**; `shared-cpu-1x` (256 MB RAM) from **~$2.19/30 days**, volumes $0.15/GB/mo, egress $0.02/GB. | **Free Plan:** $5/month free usage allowance (with credit card, up to 3 Machines); or **7-Day Trial:** $1 credit without a card. | **~$475M+** valuation (~$10M–$15M est. revenue) |
 | **[StackPath (Edge Compute & CDN Infrastructure)](https://stackpath.com)** | Edge-centric cloud infrastructure architecture engineered around distributed edge VMs, containers, and Anycast delivery close to end users. | *Shut down June 12, 2024* (company dissolved and liquidated). | *Shut down June 12, 2024* (historically offered $500 new-user credit). | **$0** (Defunct / liquidated) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted descending by GitHub star count.
 
-
-
-- **[Kubernetes & Cluster API](https://github.com)**  
-
-  Declarative Kubernetes sub-project providing unified lifecycle management APIs to provision, upgrade, and operate distributed clusters across multi-cloud, bare-metal, and edge environments.
-
-
-
-- **[Karmada](https://github.com)**  
-
-  CNCF open-source multi-cloud and multi-cluster Kubernetes orchestration system enabling centralized scheduling, failover, and federated deployment across geographically distributed clusters.
-
-
-
-- **[Liqo](https://github.com)**  
-
-  Open-source dynamic multi-cluster Kubernetes peering platform allowing clusters across different clouds and edge sites to seamlessly share compute, storage, and pod networking.
-
-
-
-- **[K3s (Rancher / CNCF)](https://github.com)**  
-
-  Lightweight, CNCF-certified Kubernetes distribution packaged as a single binary optimized for distributed edge nodes, IoT gateways, and resource-constrained sites.
-
-
-
-- **[KubeEdge](https://github.com)**  
-
-  CNCF graduated open-source platform extending native Kubernetes container orchestration to edge hosts with local autonomy and metadata sync over intermittent links.
-
-
-
-- **[OpenYurt](https://github.com)**  
-
-  CNCF open-source edge computing framework transforming standard upstream Kubernetes clusters into distributed cloud-edge architectures with node autonomy.
-
-
-
-- **[Cilium (Cluster Mesh & eBPF Networking)](https://github.com)**  
-
-  CNCF eBPF-based networking and security platform connecting multiple distributed Kubernetes clusters into a unified, encrypted Layer 3 mesh with global service load balancing.
-
-
-
-- **[Submariner](https://github.com)**  
-
-  CNCF open-source networking tool enabling direct, encrypted cross-cluster pod and service connectivity across multi-cloud and on-premises Kubernetes clusters.
-
-
-
-- **[Nomad (HashiCorp)](https://github.com)**  
-
-  Simple, flexible, single-binary distributed workload orchestrator capable of scheduling containers, VMs, and standalone binaries across multi-region cloud and edge clusters.
-
-
-
-- **[workerd (Cloudflare Workers Runtime)](https://github.com)**  
-
-  Open-source JavaScript and WebAssembly serverless edge runtime powering Cloudflare Workers, enabling self-hosted isolate-based compute across distributed PoPs.
-
-
-
-- **[Spin (Fermyon / CNCF)](https://github.com)**  
-
-  Open-source framework for building and running ultra-fast, sub-millisecond cold-start WebAssembly microservices across distributed cloud and edge nodes.
-
-
-
-- **[WasmEdge](https://github.com)**  
-
-  CNCF lightweight, high-performance WebAssembly runtime optimized for cloud-native microservices, serverless functions, and AI inference at the distributed edge.
-
-
-
-- **[Firecracker (AWS)](https://github.com)**  
-
-  Open-source virtualization technology written in Rust for launching lightweight, secure multi-tenant microVMs in milliseconds—powering modern distributed platforms like Fly.io and AWS Lambda.
-
-
-
-- **[Ceph](https://github.com)**  
-
-  Industry-standard open-source distributed storage platform providing unified S3 object, RBD block, and CephFS file storage with self-healing replication across clusters.
-
-
-
-- **[MinIO](https://github.com)**  
-
+- **[MinIO](https://github.com/minio/minio)** [![GitHub Repo stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, Kubernetes-native open-source S3-compatible object storage supporting active-active multi-site bucket replication for distributed cloud architectures.
 
+- **[Tailscale](https://github.com/tailscale/tailscale)** [![GitHub Repo stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+  Zero-config WireGuard-based mesh VPN connecting distributed edge nodes, cloud VPCs, and on-premises servers with NAT traversal and ACLs.
 
+- **[Istio](https://github.com/istio/istio)** [![GitHub Repo stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
+  Industry-standard CNCF service mesh providing mTLS, traffic routing, and multi-cluster observability across distributed Kubernetes deployments.
 
-- **[Longhorn](https://github.com)**  
+- **[Firecracker (AWS)](https://github.com/firecracker-microvm/firecracker)** [![GitHub Repo stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social&color=white)](https://github.com/firecracker-microvm/firecracker/stargazers)  
+  Open-source virtualization technology written in Rust for launching lightweight, secure multi-tenant microVMs in milliseconds—powering modern distributed platforms like Fly.io and AWS Lambda.
 
-  Cloud-native open-source distributed block storage system for Kubernetes offering replicated persistent volumes, incremental snapshots, and cross-cluster disaster recovery.
+- **[K3s (Rancher / CNCF)](https://github.com/k3s-io/k3s)** [![GitHub Repo stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers)  
+  Lightweight, CNCF-certified Kubernetes distribution packaged as a single binary optimized for distributed edge nodes, IoT gateways, and resource-constrained sites.
 
-
-
-- **[YugabyteDB](https://github.com)**  
-
-  High-performance, Apache 2.0-licensed distributed SQL database built on PostgreSQL and Raft consensus supporting geo-partitioned tables and multi-region active-active writes.
-
-
-
-- **[CockroachDB (Source-Available / Open Core)](https://github.com)**  
-
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub Repo stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Distributed, resilient SQL database engineered for geo-distributed data placement, survival goals, and automated multi-region horizontal scaling.
 
+- **[Cilium (Cluster Mesh & eBPF Networking)](https://github.com/cilium/cilium)** [![GitHub Repo stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+  CNCF eBPF-based networking and security platform connecting multiple distributed Kubernetes clusters into a unified, encrypted Layer 3 mesh with global service load balancing.
 
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub Repo stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+  CNCF graduated database clustering system for horizontal scaling and geo-distributed sharding of MySQL across cloud regions.
 
-- **[NATS & JetStream](https://github.com)**  
-
+- **[NATS & JetStream](https://github.com/nats-io/nats-server)** [![GitHub Repo stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
   Ultra-fast, lightweight open-source distributed messaging system supporting global super-clusters, leaf nodes, and geo-replicated JetStream streams across edge and cloud regions.
 
+- **[Ceph](https://github.com/ceph/ceph)** [![GitHub Repo stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers)  
+  Industry-standard open-source distributed storage platform providing unified S3 object, RBD block, and CephFS file storage with self-healing replication across clusters.
 
+- **[Nomad (HashiCorp)](https://github.com/hashicorp/nomad)** [![GitHub Repo stars](https://img.shields.io/github/stars/hashicorp/nomad?style=social&color=white)](https://github.com/hashicorp/nomad/stargazers)  
+  Simple, flexible, single-binary distributed workload orchestrator capable of scheduling containers, VMs, and standalone binaries across multi-region cloud and edge clusters.
 
-- **[Netmaker](https://github.com)**  
-
+- **[Netmaker](https://github.com/gravitl/netmaker)** [![GitHub Repo stars](https://img.shields.io/github/stars/gravitl/netmaker?style=social&color=white)](https://github.com/gravitl/netmaker/stargazers)  
   Cloud-native open-source virtual networking and WireGuard mesh platform automating encrypted, low-latency overlay networks across multi-cloud VPCs and edge servers.
 
+- **[Talos Linux](https://github.com/siderolabs/talos)** [![GitHub Repo stars](https://img.shields.io/github/stars/siderolabs/talos?style=social&color=white)](https://github.com/siderolabs/talos/stargazers)  
+  Immutable, API-driven open-source Linux OS built specifically for running distributed Kubernetes clusters with zero SSH drift.
 
+- **[WasmEdge](https://github.com/WasmEdge/WasmEdge)** [![GitHub Repo stars](https://img.shields.io/github/stars/WasmEdge/WasmEdge?style=social&color=white)](https://github.com/WasmEdge/WasmEdge/stargazers)  
+  CNCF lightweight, high-performance WebAssembly runtime optimized for cloud-native microservices, serverless functions, and AI inference at the distributed edge.
 
-### Additional Strong Open-Source Options
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub Repo stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+  High-performance, Apache 2.0-licensed distributed SQL database built on PostgreSQL and Raft consensus supporting geo-partitioned tables and multi-region active-active writes.
 
+- **[workerd (Cloudflare Workers Runtime)](https://github.com/cloudflare/workerd)** [![GitHub Repo stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
+  Open-source JavaScript and WebAssembly serverless edge runtime powering Cloudflare Workers, enabling self-hosted isolate-based compute across distributed PoPs.
 
+- **[Longhorn](https://github.com/longhorn/longhorn)** [![GitHub Repo stars](https://img.shields.io/github/stars/longhorn/longhorn?style=social&color=white)](https://github.com/longhorn/longhorn/stargazers)  
+  Cloud-native open-source distributed block storage system for Kubernetes offering replicated persistent volumes, incremental snapshots, and cross-cluster disaster recovery.
 
-- **[OpenStack](https://github.com)** — Comprehensive open-source IaaS cloud platform capable of powering distributed multi-region private and sovereign cloud infrastructure.
+- **[Coroot](https://github.com/coroot/coroot)** [![GitHub Repo stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
+  Open-source eBPF observability platform automatically mapping cross-region service dependencies, network latency, and distributed bottlenecks.
 
-- **[Talos Linux](https://github.com)** — Immutable, API-driven open-source Linux OS built specifically for running distributed Kubernetes clusters with zero SSH drift.
+- **[KubeEdge](https://github.com/kubeedge/kubeedge)** [![GitHub Repo stars](https://img.shields.io/github/stars/kubeedge/kubeedge?style=social&color=white)](https://github.com/kubeedge/kubeedge/stargazers)  
+  CNCF graduated open-source platform extending native Kubernetes container orchestration to edge hosts with local autonomy and metadata sync over intermittent links.
 
-- **[FRRouting (FRR)](https://github.com)** — Open-source IP routing suite implementing BGP, EVPN, and BFD for building custom Anycast edge PoPs and multi-region interconnects.
+- **[Spin (Fermyon / CNCF)](https://github.com/fermyon/spin)** [![GitHub Repo stars](https://img.shields.io/github/stars/fermyon/spin?style=social&color=white)](https://github.com/fermyon/spin/stargazers)  
+  Open-source framework for building and running ultra-fast, sub-millisecond cold-start WebAssembly microservices across distributed cloud and edge nodes.
 
-- **[Coroot](https://github.com)** — Open-source eBPF observability platform automatically mapping cross-region service dependencies, network latency, and distributed bottlenecks.
+- **[OpenStack](https://github.com/openstack/openstack)** [![GitHub Repo stars](https://img.shields.io/github/stars/openstack/openstack?style=social&color=white)](https://github.com/openstack/openstack/stargazers)  
+  Comprehensive open-source IaaS cloud platform capable of powering distributed multi-region private and sovereign cloud infrastructure.
+
+- **[Karmada](https://github.com/karmada-io/karmada)** [![GitHub Repo stars](https://img.shields.io/github/stars/karmada-io/karmada?style=social&color=white)](https://github.com/karmada-io/karmada/stargazers)  
+  CNCF open-source multi-cloud and multi-cluster Kubernetes orchestration system enabling centralized scheduling, failover, and federated deployment across geographically distributed clusters.
+
+- **[Kubernetes Cluster API](https://github.com/kubernetes-sigs/cluster-api)** [![GitHub Repo stars](https://img.shields.io/github/stars/kubernetes-sigs/cluster-api?style=social&color=white)](https://github.com/kubernetes-sigs/cluster-api/stargazers)  
+  Declarative Kubernetes sub-project providing unified lifecycle management APIs to provision, upgrade, and operate distributed clusters across multi-cloud, bare-metal, and edge environments.
+
+- **[FRRouting (FRR)](https://github.com/FRRouting/frr)** [![GitHub Repo stars](https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white)](https://github.com/FRRouting/frr/stargazers)  
+  Open-source IP routing suite implementing BGP, EVPN, and BFD for building custom Anycast edge PoPs and multi-region interconnects.
+
+- **[Submariner](https://github.com/submariner-io/submariner)** [![GitHub Repo stars](https://img.shields.io/github/stars/submariner-io/submariner?style=social&color=white)](https://github.com/submariner-io/submariner/stargazers)  
+  CNCF open-source networking tool enabling direct, encrypted cross-cluster pod and service connectivity across multi-cloud and on-premises Kubernetes clusters.
+
+- **[OpenYurt](https://github.com/openyurtio/openyurt)** [![GitHub Repo stars](https://img.shields.io/github/stars/openyurtio/openyurt?style=social&color=white)](https://github.com/openyurtio/openyurt/stargazers)  
+  CNCF open-source edge computing framework transforming standard upstream Kubernetes clusters into distributed cloud-edge architectures with node autonomy.
+
+- **[Liqo](https://github.com/liqotech/liqo)** [![GitHub Repo stars](https://img.shields.io/github/stars/liqotech/liqo?style=social&color=white)](https://github.com/liqotech/liqo/stargazers)  
+  Open-source dynamic multi-cluster Kubernetes peering platform allowing clusters across different clouds and edge sites to seamlessly share compute, storage, and pod networking.
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Distributed-Cloud-Infrastructure&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Distributed-Cloud-Infrastructure&type=date&legend=topeleft)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Distributed Cloud Infrastructure**! 🙏  
+If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new platforms or open-source projects
+- 📢 **Sharing** it with your cloud architecture, SRE, and DevOps community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
